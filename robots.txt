@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://bnn-tawny.vercel.app/sitemap.xml
